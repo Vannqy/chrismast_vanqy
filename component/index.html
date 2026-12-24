@@ -317,7 +317,7 @@ function showLetter(){
     const c=chars[i++];
     if(c===undefined)return;
     w.textContent+=c;if(c.trim())clack();box.scrollTop=box.scrollHeight;
-    typer=setTimeout(type,/[.!?\n]/.test(c)?900:c===','?500:160);
+    typer=setTimeout(type,/[.!?\n]/.test(c)?70:c===','?70:70);
   })();
 }
 $('next').onclick=()=>{page++;showLetter()};
