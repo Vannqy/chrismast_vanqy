@@ -24,7 +24,7 @@ def norm(text, strip_accents=False):
 
 
 # Giờ Việt Nam: trước mốc này chỉ gửi, từ mốc này chỉ đọc
-OPEN_AT = datetime(2026, 12, 24, 18, 0, tzinfo=timezone(timedelta(hours=7)))
+OPEN_AT = datetime(2026, 12, 24, 17, 30, tzinfo=timezone(timedelta(hours=7)))
 MAX_LENGTH = 2000  # khớp với ràng buộc trong supabase.sql
 
 NAMES = [n.strip() for n in (ROOT / "names.txt").read_text(encoding="utf-8").splitlines() if n.strip()]
