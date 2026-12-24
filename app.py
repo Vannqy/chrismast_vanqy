@@ -54,7 +54,7 @@ def is_open():
 
 def read_letters(name):
     if not is_open():
-        return {"error": "Thư sẽ mở lúc 18h ngày 24/12. Bạn quay lại sau nhé."}
+        return {"error": "Thư sẽ mở lúc 17h30 ngày 24/12. Bạn quay lại sau nhé."}
     to = find(name)
     if not to:
         return {"error": "Không thấy tên này. Bạn nhập đầy đủ họ và tên nhé."}
